@@ -23,7 +23,7 @@ public class Project{
                 System.out.print("Enter your password: ");
                 String Password = input.next();
                 if(isAccess(login, Password)){
-                    System.out.println("Welcome Zhumaniaz teacher!");
+                    System.out.println("Welcome teacher!");
                     f1.loading(1000);
                     while(true){
                         System.out.println("-- Student Management System");
