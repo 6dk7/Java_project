@@ -40,7 +40,7 @@ java Project
 Select option 1 to sign in.
 
 Use the following login information:
-Login: unknown
+Login: teacher
 
 Password: 111
 
